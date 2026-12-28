@@ -1,0 +1,20 @@
+[
+ {
+  "level": "easy",
+  "seed": 1004,
+  "machine": 4,
+  "sha": "e6b947a6de4dbd50f5e16481913fd3779c64216f56bcd04b91f33f55ae9e8cc7"
+ },
+ {
+  "level": "normal",
+  "seed": 1003,
+  "machine": 8,
+  "sha": "00e4aba33b4ce949f6426ec75c20ba39a4350a78309d29d3f074aee058f752fd"
+ },
+ {
+  "level": "hard",
+  "seed": 1011,
+  "machine": 12,
+  "sha": "d7a1b6c8faa78466faacea032e6f636621aeae3b008431fcc33cc47eddb9dbda"
+ }
+]

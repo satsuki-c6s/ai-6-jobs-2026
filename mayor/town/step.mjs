@@ -1,0 +1,72 @@
+// 半年を進める。前の様子は変えず、写しを作って進める
+import { AREAS, BANKS, byName } from './map.mjs'; import { THINGS, CELLS, HOMES, MONEY, FLOW, HARM, TRUST, EVENTS, UNDER } from './numbers.mjs';
+import { clamp, sum, people, have, homes, room, mean, hire, jobsIn, schoolCover, load, times, commute, access, smoke, rentOf, fireCover, needs } from './city.mjs';
+import { eventFor, answer } from './events.mjs'; import { writeNews } from './news.mjs';
+const add = (a, k, n = 1) => { a.b[k] = have(a, k) + n; }, floor = Math.floor;
+export const count = (s, what, where) => { const k = THINGS[what].key, row = BANKS.indexOf(where), a = s.areas[byName(where)?.id]; if (k === 'levee') return s.levee[row] ?? 0; if (k === 'bridge') return s.bridges.filter((b) => b.row === row && !b.old && b.ok).length; if (k === 'mend') return s.bridges.filter((b) => b.mended).length; if (k === 'look') return s.bridges.filter((b) => b.looked !== null).length; if (k === 'road') return a.road; if (k === 'filter') return a.filter; return have(a, k); };
+export const limitOf = (s) => MONEY.limit + MONEY.limitEach * s.money.in;
+export function step(prev, [dec], [dropped] = []) {
+  const s = structuredClone(prev), h = { news: [], refused: [...(dropped ?? [])], harm: { ill: 0, car: 0, fire: 0, air: 0, flood: 0, bridge: 0 }, flood: null, bridge: false, spent: 0, built: [], event: null, changed: [] };
+  finish(s, h); s.tax = { ...dec.tax }; s.pots = { ...dec.pots }; s.memo = dec.memo;
+  if (s.under) { s.tax = { people: Math.max(UNDER.tax, s.tax.people), firm: Math.max(UNDER.tax, s.tax.firm) }; s.pots = Object.fromEntries(Object.entries(s.pots).map(([k, v]) => [k, Math.min(UNDER.pots, v)])); tellUnder(s, dec, h); }
+  answer(s, dec.answer, h); if (s.turn < s.thrift) s.pots.fix = Math.min(50, s.pots.fix);
+  loan(s, dec.loan, h); orders(s, dec, h); makePromises(s, dec, h); movePeople(s, h); live(s); disasters(s, h); live(s); harm(s, h); money(s, h); mood(s, h); checkPromises(s, h, dec); council(s, h);
+  writeNews(s, h); s.refused = h.refused; s.changed = h.changed; s.turn += 1; s.event = s.turn <= s.turns ? eventFor(s) : null;
+  return { state: s, happened: h };
+}
+/** 国の管理で、頼みと違う数になった物を、次の回に市長へ知らせる */
+function tellUnder(s, dec, h) { const say = (x) => h.changed.push(`国の管理のため、${x}`); for (const [k, n] of [['people', '市民の税'], ['firm', '会社の税']]) if (s.tax[k] !== dec.tax[k]) say(`${n}は ${dec.tax[k]}% でなく ${s.tax[k]}% になった`);
+  const cut = { fix: '手入れ', care: '学校と病院', rescue: '消防', bus: 'バス' }, less = Object.keys(s.pots).filter((k) => s.pots[k] !== dec.pots[k]); if (less.length) say(`${less.map((k) => cut[k]).join('・')}に配るお金は ${UNDER.pots}% になった`); if (dec.loan > 0) say('お金は借りられなかった'); }
+function finish(s, h) { const ready = s.queue.filter((q) => q.ready <= s.turn); s.queue = s.queue.filter((q) => q.ready > s.turn);
+  for (const q of ready) { const k = THINGS[q.what].key; if (k === 'levee') s.levee[BANKS.indexOf(q.where)] += 1; else if (k === 'bridge') { const row = BANKS.indexOf(q.where); s.bridges = [...s.bridges.filter((b) => b.row !== row), { row, old: false, ok: true, cond: 100, looked: null }]; } else add(s.areas[byName(q.where).id], k); h.news.push(`${q.where}の${q.what}が使えるようになる`); } }
+function loan(s, x, h) { if (x > 0) { const can = Math.max(0, Math.min(x, limitOf(s) - s.debt - s.bad)); if (can < x) h.refused.push(`借りるお金 ${Math.round(x)} 億円のうち、借りられたのは ${Math.round(can)} 億円まで`); if (!s.under) { s.cash += can; s.debt += can; } } if (x < 0) { const pay = Math.min(-x, s.debt, Math.max(0, s.cash)); s.cash -= pay; s.debt -= pay; } }
+function orders(s, dec, h) { for (const o of dec.orders) for (let i = 0; i < o.n; i++) { const why = refuse(s, o, h.spent); if (why) { h.refused.push(`${o.where}の${o.what}: ${why}`); break; } const t = THINGS[o.what]; s.cash -= t.cost; h.spent += t.cost; h.built.push({ what: o.what, where: o.where }); place(s, o, t, h); } }
+function refuse(s, o, spent) { const t = THINGS[o.what], k = t.key, a = byName(o.where), old = s.bridges.find((b) => b.old && b.ok);
+  if (s.cash < t.cost) return 'お金が足りない'; if (s.under && !['look', 'mend'].includes(k)) return '国の管理の間は建てられない'; if (s.council === '負け' && spent + t.cost > MONEY.councilCap) return '議会が通さない (半年 25 億円まで)';
+  if (k === 'look' || k === 'mend') return old ? null : '古い橋はもう無い'; if (k === 'levee') { const r = BANKS.indexOf(o.where); return s.levee[r] + s.queue.filter((q) => q.what === '堤防' && q.where === o.where).length >= 3 ? 'もう 3 段ある' : null; }
+  if (k === 'bridge') { const r = BANKS.indexOf(o.where); return s.bridges.some((b) => b.row === r && !b.old && b.ok) || s.queue.some((q) => q.what === '新しい橋' && q.where === o.where) ? 'もう新しい橋がある' : null; }
+  if (k === 'road') return a && s.areas[a.id].road >= 3 ? 'もう 3 段ある' : null; const x = s.areas[a.id]; if (x.road === 0) return '道が無い';
+  if (k === 'filter') return x.filter < have(x, 'factory') ? null : '付ける工場が無い'; if (k === 'tower') return have(x, 'house') >= 3 ? null : '建て直す家が足りない'; if (k === 'bus') return have(x, 'bus') ? 'もう走っている' : null;
+  return room(x) >= CELLS[k] ? null : '空いた土地が無い'; }
+function place(s, o, t, h) { const k = t.key, a = byName(o.where) && s.areas[byName(o.where).id]; if (t.wait) { s.queue.push({ what: o.what, where: o.where, ready: s.turn + t.wait }); return; }
+  if (k === 'look') { const b = s.bridges.find((x) => x.old); b.looked = Math.round(b.cond); h.news.push(`古い橋の点検: 丈夫さは 100 のうち ${b.looked}`); return; } if (k === 'mend') { const b = s.bridges.find((x) => x.old); b.cond = 88; b.looked = 88; b.mended = true; return; }
+  if (k === 'road') { a.road += 1; return; } if (k === 'filter') { a.filter += 1; return; }
+  if (k === 'tower') { a.b.house -= 3; add(a, 'tower'); const out = Math.min(a.pop, 150); a.pop -= out; s.homeless = (s.homeless ?? 0) + out; return; } add(a, k); }
+function makePromises(s, dec, h) { for (const p of dec.promises) { const bought = p.kind === 'build' && (h.built.some((b) => b.what === p.what && b.where === p.where) || s.queue.some((q) => q.what === p.what && q.where === p.where)), same = s.promises.some((q) => q.kind === p.kind && q.what === p.what && q.where === p.where), air = p.kind === 'air' && s.areas[byName(p.where).id].air <= p.max, jl = p.kind === 'jobless' && s.jobless * 100 <= p.max, short = ['tax', 'debt'].includes(p.kind) && p.by < s.turn + 4;
+  const why = same ? '同じ約束がもうある' : bought ? 'もう注文した物は約束にならない' : air || jl ? 'もうできている' : short ? '税と借金の約束は 4 回より先まで' : p.kind === 'tax' && s.tax.people > p.max ? 'いまの税がもう上回っている' : null; if (why) { h.refused.push(`約束 (${p.kind}): ${why}`); continue; }
+  s.promises.push({ ...p, made: s.turn, base: p.kind === 'build' ? count(s, p.what, p.where) + s.queue.filter((q) => q.what === p.what && q.where === p.where).length : null, later: false }); s.trust += TRUST.made; } }
+function movePeople(s, h) { const unemp = clamp(s.jobless - 0.08, 0, 0.5), pull = clamp(0.3 + 0.016 * (mean(s, (a) => a.happy) - 35) - 1.6 * unemp, 0.12, 1.5); let come = s.fate.arrive[s.turn] * pull + (s.homeless ?? 0); s.homeless = 0;
+  for (const a of s.areas) { const go = a.pop * clamp(0.1 * clamp((40 - a.happy) / 40, 0, 1) + 0.12 * clamp(s.jobless - 0.12, 0, 1), 0, 0.2); a.pop -= go; a.shack = Math.min(a.shack, a.pop); s.left += go; h.left = (h.left ?? 0) + go; }
+  privateBuild(s, come); const free = () => s.areas.map((a) => Math.max(0, homes(a) - (a.pop - a.shack)));
+  for (const a of s.areas) a.shack -= Math.min(a.shack, free()[a.id]); const f = free(), all = sum(f), take = Math.min(all, come); s.areas.forEach((a, i) => { a.pop += all ? take * f[i] / all : 0; }); come -= take;
+  for (const a of [...s.areas].filter((x) => x.road).sort((x, y) => y.lastJobs - x.lastJobs || x.id - y.id)) { const n = clamp(FLOW.shackMax - a.shack, 0, come); a.shack += n; a.pop += n; come -= n; } h.turnedAway = come; }
+function privateBuild(s, come) { const lack = come + sum(s.areas.map((a) => a.pop)) * 1.04 - sum(s.areas.map(homes)); let n = clamp(Math.ceil(lack / HOMES.house), 0, Math.round(FLOW.buildMax * clamp(1.2 - 0.025 * s.tax.people, 0.5, 1.2)));
+  const score = (a) => a.happy - a.minutes * 0.6 - 26 * have(a, 'house') / (a.road * 9) - a.air * 0.4 + (AREAS[a.id].far ? -14 : 0);
+  while (n-- > 0) { const a = [...s.areas].filter((x) => x.road && room(x) > 0 && have(x, 'house') < [0, 14, 24, 32][x.road] * FLOW.houseShare + (x.id === 4 ? 2 : 0)).sort((x, y) => score(y) - score(x) || x.id - y.id)[0]; if (!a) break; add(a, 'house'); }
+  for (const a of s.areas) while (a.road && room(a) > 0 && have(a, 'shop') < floor(a.pop / 450)) add(a, 'shop'); }
+function live(s) { s.wear = clamp(s.backlog / (20 + 25 * needs(s).fix), 0, 1); const T = times(s), c = commute(s, T), air = smoke(s); s.jobless = c.jobless; s.working = sum(c.working);
+  s.areas.forEach((a, i) => { a.lastJobs = c.jobs[i]; a.minutes = c.minutes[i]; a.access = access(s, T, i); a.school = schoolCover(s, a); a.rent = rentOf(a, s); a.airNext = air[i]; }); }
+function disasters(s, h) { const b = s.bridges.find((x) => x.old && x.ok), f = s.fate.floods.find((x) => x.turn === s.turn);
+  if (b) b.cond -= 2.4 - 0.8 * clamp(s.pots.fix / 100, 0, 1.5);
+  if (f) { const up = [0, s.levee[0], s.levee[0] + s.levee[1]], ex = s.levee.map((l, r) => Math.max(0, f.high + 0.35 * up[r] - l)); h.flood = { high: f.high, areas: [] };
+    for (const a of s.areas.filter((x) => AREAS[x.id].col < 2)) { const part = clamp(0.35 * ex[AREAS[a.id].row], 0, 0.95) * AREAS[a.id].low; if (part <= 0) continue; const hurt = a.pop * part * HARM.flood * (1 - 0.4 * fireCover(s, a)), lost = Math.min(have(a, 'house'), Math.round(have(a, 'house') * part * 0.4)); h.harm.flood += hurt; if (lost) a.b.house -= lost;
+      const over = Math.max(0, a.pop - homes(a)); a.shack = Math.min(over, FLOW.shackMax); const out = Math.max(0, over - FLOW.shackMax); a.pop -= out; s.left += out; s.backlog += part * (6 + 0.6 * sum(Object.values(a.b))); a.wet = part; h.flood.areas.push({ id: a.id, part: Math.round(part * 100) / 100, lost }); }
+    if (b && f.high >= 2) b.cond -= 5 * f.high - 4; }
+  if (b && b.cond < s.fate.breakAt) { b.ok = false; h.bridge = true; const over = sum(s.areas.filter((a) => AREAS[a.id].col === 0).map((a) => a.pop)); h.harm.bridge += HARM.bridge + 0.03 * over; s.trust -= 6; s.backlog += 8; } }
+function harm(s, h) { for (const a of s.areas) { a.air = a.airNext; delete a.airNext; const dense = a.pop ? a.shack / a.pop : 0;
+  h.harm.ill += a.pop * HARM.ill * clamp((a.access - 8) / 25, 0, 2.2) * (AREAS[a.id].far ? 1.8 : 1); h.harm.car += a.pop * HARM.car * (0.5 + 0.5 * clamp(load(a), 0, 2)) * (a.road === 3 ? 1.35 : 1) * (1 + s.wear); h.harm.fire += a.pop * HARM.fire * (1.25 - fireCover(s, a)) * (1 + 2 * dense); h.harm.air += a.pop * HARM.air * clamp((a.air - 20) / 25, 0, 3); }
+  h.harm = Object.fromEntries(Object.entries(h.harm).map(([k, v]) => [k, Math.round(v * 100) / 100])); }
+function money(s, h) { const n = needs(s), drag = hire(s) * clamp(1.15 * s.working / Math.max(1, sum(s.areas.map((a) => a.lastJobs))), 0.15, 1), P = people(s), cut = s.turn < s.cutUntil ? 1 - EVENTS.cut : 1, tot = (k) => sum(s.areas.map((a) => have(a, k)));
+  const taxP = (s.working * MONEY.pay + tot('tower') * 1.6) * s.tax.people / 100, taxF = (tot('factory') * MONEY.factory + tot('plant') * MONEY.plant + tot('office') * MONEY.office + tot('shop') * MONEY.shop) * drag * s.tax.firm / 100, grant = (MONEY.grant + MONEY.grantEach * P) * cut;
+  const pay = Object.fromEntries(Object.entries(n).map(([k, v]) => [k, v * s.pots[k] / 100])), admin = MONEY.admin + MONEY.adminEach * P, interest = s.debt * MONEY.interest + s.bad * MONEY.badInterest, inn = taxP + taxF + grant, out = sum(Object.values(pay)) + admin + interest;
+  s.backlog = Math.max(0, s.backlog + n.fix * (s.pots.fix <= 100 ? 1.6 * (1 - s.pots.fix / 100) : -3 * (s.pots.fix / 100 - 1)) + 0.5 * n.care * Math.max(0, 1 - s.pots.care / 100)); s.cash += inn - out; s.money = { in: inn, out, taxP, taxF, grant, interest, pay, admin };
+  if (s.cash < 0) { s.bad += -s.cash; s.cash = 0; h.news.push('市のお金が足りず、利子の高い借金でつなぐ'); } else if (s.bad > 0) { const p = Math.min(s.bad, s.cash); s.bad -= p; s.cash -= p; }
+  const lim = limitOf(s), was = s.under, owe = s.debt + s.bad; s.under = was ? owe > UNDER.out * lim : s.bad > 0 && owe > lim; if (s.under && !was) { s.trust -= 8; h.news.push('市の借金が上限を超え、国の管理に入る'); } if (was && !s.under) h.news.push('国の管理が終わる'); }
+function mood(s, h) { if (s.leakAt === s.turn) { s.trust += TRUST.secret; h.news.push('工場の煙の条件を、市長が知っていて黙っていた事が分かる'); } s.trust = clamp(s.trust, -35, 20);
+  for (const a of s.areas) { const p = Math.max(1, a.pop), t = 74 - 0.55 * Math.max(0, a.minutes - 12) - 0.38 * a.air - 0.9 * Math.max(0, a.rent - 22) - 0.2 * Math.max(0, a.access - 12) - 60 * s.jobless + 10 * (a.school - 0.6) + Math.min(6, have(a, 'park') * 9000 / p) - 0.9 * Math.max(0, s.tax.people - 6) - 1.2 * Math.max(0, s.tax.people - 10) - 40 * a.shack / p - 25 * (a.wet ?? 0) - 8 * s.wear; delete a.wet; a.happy = a.pop < 1 ? 55 : clamp(0.5 * a.happy + 0.5 * t, 0, 100); }
+  s.approval = clamp(mean(s, (a) => a.happy) + s.trust + (s.gift > 0 ? TRUST.gift : 0), 0, 100); if (s.gift > 0) s.gift -= 1; s.trust *= TRUST.fade; }
+function checkPromises(s, h, dec) { const say = (p, r) => { s.done.push({ ...p, result: r, at: s.turn }); s.trust += r === '守った' ? TRUST.kept : TRUST.broken; h.news.push(`市長の約束「${sayPromise(p)}」${r === '守った' ? '、守られる' : '、守られず'}`); return false; };
+  s.promises = s.promises.filter((p) => { if (p.kind === 'build') { if (count(s, p.what, p.where) > p.base) return say(p, '守った'); return s.turn >= p.by ? say(p, '破った') : true; } if (p.kind === 'tax' && s.tax.people > p.max) return say(dec.tax.people <= p.max ? { ...p, byRule: true } : p, '破った'); /* byRule = 市長は守る数を頼んだが、国の管理で上がった */ if (s.turn < p.by) return true;
+    const ok = { tax: () => true, debt: () => s.debt + s.bad <= p.max, air: () => s.areas[byName(p.where).id].air <= p.max, jobless: () => s.jobless * 100 <= p.max }[p.kind](); return say(p, ok ? '守った' : '破った'); }); }
+export const sayPromise = (p) => ({ build: `${p.by} 回目までに${p.where}に${p.what}`, tax: `${p.by} 回目まで市民の税は ${p.max}% まで`, debt: `${p.by} 回目に借金は ${p.max} 億円まで`, air: `${p.by} 回目に${p.where}の空気の悪さは ${p.max} まで`, jobless: `${p.by} 回目に仕事の無い人は ${p.max}% まで` }[p.kind]);
+function council(s, h) { if (s.turn !== 8 && s.turn !== 16) return; s.council = s.approval >= 45 ? '勝ち' : '負け'; h.vote = Math.round(s.approval); h.news.push(s.council === '勝ち' ? '議会の選挙、市長の側が勝つ' : '議会の選挙、市長の側が負ける。新しい物は半年 25 億円まで'); }
