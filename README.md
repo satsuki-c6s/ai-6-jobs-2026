@@ -10,7 +10,9 @@ YouTube チャンネル「さつきのOSS研究室」の動画「2026年 最新A
 - Claude と GPT は月ぎめのプランの道具から、Gemini・Grok・Qwen は API から動かしました。
 - 考える深さは、各社の始めの設定のままです (Claude・GPT・Gemini は medium、Grok・Qwen は high)。そろえてはいません。
 
-<!-- 動画と note の記事の URL は、公開の後にここに入れる -->
+動画: https://youtu.be/oVz3yB8lJkU
+
+記事 (note): https://note.com/happy_hound3166/n/nb8792dd7d01d
 
 ## 見る
 
