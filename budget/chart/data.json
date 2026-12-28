@@ -1,0 +1,69 @@
+{
+ "budget": [
+  {
+   "key": "sonnet",
+   "name": "Claude Sonnet 5.6",
+   "score": {
+    "shirei": 73.13085143967496,
+    "mayor": 77.00045329063278,
+    "tantei": 100,
+    "sensei": 98.95833333333333
+   },
+   "x": 87.27240951591027,
+   "y": 2.6993020000000003,
+   "estimate": true
+  },
+  {
+   "key": "haiku",
+   "name": "Claude Haiku 5.5",
+   "score": {
+    "shirei": 65.94793322734499,
+    "mayor": 73.21946082902835,
+    "tantei": 83.33333333333333,
+    "sensei": 85.41666666666667
+   },
+   "x": 76.97934851409333,
+   "y": 0.47419079999999997,
+   "estimate": true
+  },
+  {
+   "key": "terra",
+   "name": "GPT-6.1 Terra",
+   "score": {
+    "shirei": 71.83028616852147,
+    "mayor": 78.84826642036765,
+    "tantei": 58.333333333333336,
+    "sensei": 63.541666666666664
+   },
+   "x": 68.13838814722229,
+   "y": 0.459922,
+   "estimate": true
+  },
+  {
+   "key": "helium",
+   "name": "Gemini Helium",
+   "score": {
+    "shirei": 76.73887122416535,
+    "mayor": 80.09483897093173,
+    "tantei": 100,
+    "sensei": 62.5
+   },
+   "x": 79.83342754877427,
+   "y": 5.433303,
+   "estimate": false
+  },
+  {
+   "key": "deepseek",
+   "name": "DeepSeek V4.1 Flash 1214",
+   "score": {
+    "shirei": 76.25088323617736,
+    "mayor": 73.55667611029128,
+    "tantei": 100,
+    "sensei": 68.75
+   },
+   "x": 79.63938983661716,
+   "y": 0.8407268999999999,
+   "estimate": false
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "kaisha/sonnet": {
+  "first": 36,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "kaisha/terra": {
+  "first": 36,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "kaisha/haiku": {
+  "first": 36,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "kaisha/helium": {
+  "first": 36,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "kaisha/deepseek": {
+  "first": 36,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "mayor/deepseek": {
+  "first": 40,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "mayor/haiku": {
+  "first": 40,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "mayor/helium": {
+  "first": 40,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "mayor/sonnet": {
+  "first": 40,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "mayor/terra": {
+  "first": 40,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "sensei/deepseek": {
+  "first": 4,
+  "again": 1,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "sensei/haiku": {
+  "first": 4,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "sensei/helium": {
+  "first": 4,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "sensei/sonnet": {
+  "first": 4,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "sensei/terra": {
+  "first": 4,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "shirei/deepseek": {
+  "first": 36,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "shirei/haiku": {
+  "first": 36,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "shirei/helium": {
+  "first": 36,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "shirei/sonnet": {
+  "first": 36,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "shirei/terra": {
+  "first": 36,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "tantei/deepseek": {
+  "first": 14,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "tantei/haiku": {
+  "first": 17,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "tantei/helium": {
+  "first": 16,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "tantei/sonnet": {
+  "first": 15,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "tantei/terra": {
+  "first": 17,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "torihiki/terra": {
+  "first": 48,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "torihiki/sonnet": {
+  "first": 48,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "torihiki/haiku": {
+  "first": 48,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "torihiki/helium": {
+  "first": 48,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "torihiki/deepseek": {
+  "first": 48,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ }
+}

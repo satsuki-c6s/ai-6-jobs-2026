@@ -18,6 +18,14 @@ YouTube チャンネル「さつきのOSS研究室」の動画「2026年 最新A
 
 `index.html` をブラウザで開くと、仕事を選んで、AI の動きを箱庭で見られます。外のサイトは呼びません。3D の絵 (WebGL 2) が出るブラウザが要ります。
 
+## 手ごろな値段の AI の版
+
+同じ 6 つの仕事を、手ごろな値段の 5 つの AI (Claude Sonnet 5.6・Claude Haiku 5.5・GPT-6.1 Terra・Gemini Helium・DeepSeek V4.1 Flash 1214) にも頼みました。記録・点・設定・見て回れるページは [budget/](budget/README.md) にあります (60 本)。
+
+- 市長・司令官・探偵・先生は、同じ場面・同じ頼み方です。会社と取引は、競う相手がちがうので、点を並べられません。
+- DeepSeek は、公開されている重みを、別の会社 (CoreWeave) のサーバーで動かしました。Claude の 2 つと Terra は、月ぎめの契約で動かし、代金は公開の値段で計算しました。
+- 点と、必ず一緒に読んでほしい事は [budget/scores/](budget/scores/README.md) にあります。
+
 ## 入っている物
 
 | 仕事 | 内容 | 模型と計算 | 前に決めた線 | 見る |
