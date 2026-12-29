@@ -1,0 +1,81 @@
+{
+ "software": "llama.cpp b13602",
+ "maxOutputTokens": 32000,
+ "waitMinutes": {
+  "ふつう": 20,
+  "先生": 40
+ },
+ "ais": [
+  {
+   "id": "llmjp42",
+   "label": "LLM-jp-4.2 8B",
+   "maker": "国立情報学研究所",
+   "base": "一から",
+   "weights": "作った人の Q4_K_M",
+   "revision": "65a67ffc",
+   "thinking": "何も足さない (= medium)",
+   "sampling": "家の PC の版 (../home/settings.json) と同じ"
+  },
+  {
+   "id": "elyza32",
+   "label": "ELYZA-Thinking-1.0 32B",
+   "maker": "ELYZA",
+   "base": "LLM-jp-4",
+   "weights": "別の人の Q4_K_M",
+   "revision": "8a8ba26c",
+   "thinking": "何も足さない (切り替えは無い)",
+   "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 0,
+    "min_p": 0
+   }
+  },
+  {
+   "id": "swallow20",
+   "label": "GPT-OSS-Swallow 20B",
+   "maker": "産総研と東京科学大学",
+   "base": "OpenAI の gpt-oss",
+   "weights": "別の人の MXFP4",
+   "revision": "71e2b23a",
+   "thinking": "何も足さない (= medium)",
+   "sampling": {
+    "temperature": 1,
+    "top_p": 1,
+    "top_k": 0,
+    "min_p": 0
+   }
+  },
+  {
+   "id": "edama31",
+   "label": "edama-petit-0.1 31B",
+   "maker": "Third Intelligence",
+   "base": "一から",
+   "weights": "作った人の Q4_0",
+   "revision": "94af6207",
+   "thinking": "何も足さない (= 考える)",
+   "sampling": {
+    "temperature": 1,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0,
+    "presence_penalty": 0
+   }
+  },
+  {
+   "id": "catpaws8",
+   "label": "CAT-Paws 8B",
+   "maker": "サイバーエージェント",
+   "base": "Alibaba の Qwen3",
+   "weights": "別の人の Q4_K_M",
+   "revision": "fc62659e",
+   "thinking": "何も足さない (= 考える)",
+   "sampling": {
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0
+   }
+  }
+ ]
+}

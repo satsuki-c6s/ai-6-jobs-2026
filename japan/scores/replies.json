@@ -1,0 +1,142 @@
+{
+ "mayor/llmjp42": {
+  "first": 40,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "sensei/llmjp42": {
+  "first": 4,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "shirei/llmjp42": {
+  "first": 36,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "tantei/llmjp42": {
+  "first": 15,
+  "again": 1,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "mayor/elyza32": {
+  "first": 40,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "sensei/elyza32": {
+  "first": 4,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "shirei/elyza32": {
+  "first": 36,
+  "again": 0,
+  "cut": 1,
+  "late": 0,
+  "empty": 0
+ },
+ "tantei/elyza32": {
+  "first": 20,
+  "again": 0,
+  "cut": 2,
+  "late": 0,
+  "empty": 0
+ },
+ "mayor/swallow20": {
+  "first": 40,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "sensei/swallow20": {
+  "first": 4,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "shirei/swallow20": {
+  "first": 36,
+  "again": 4,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "tantei/swallow20": {
+  "first": 5,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "mayor/edama31": {
+  "first": 40,
+  "again": 10,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "sensei/edama31": {
+  "first": 4,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "shirei/edama31": {
+  "first": 36,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "tantei/edama31": {
+  "first": 21,
+  "again": 2,
+  "cut": 2,
+  "late": 0,
+  "empty": 0
+ },
+ "mayor/catpaws8": {
+  "first": 40,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "sensei/catpaws8": {
+  "first": 4,
+  "again": 0,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "shirei/catpaws8": {
+  "first": 36,
+  "again": 1,
+  "cut": 0,
+  "late": 0,
+  "empty": 0
+ },
+ "tantei/catpaws8": {
+  "first": 16,
+  "again": 3,
+  "cut": 1,
+  "late": 0,
+  "empty": 0
+ }
+}

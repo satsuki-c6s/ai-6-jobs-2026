@@ -1,0 +1,4874 @@
+{
+ "sensei-s801-llmjp42": {
+  "llmjp42": {
+   "main": [
+    0,
+    71,
+    68,
+    63,
+    59
+   ],
+   "of": 96,
+   "practice": [
+    0,
+    17,
+    17,
+    16
+   ],
+   "why": [
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 15,
+     "順番": 1,
+     "端数": 0,
+     "ほか": 9,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 10,
+     "ほか": 18,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 7,
+     "順番": 0,
+     "端数": 18,
+     "ほか": 8,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 3,
+     "順番": 0,
+     "端数": 13,
+     "ほか": 21,
+     "決められない": 0,
+     "読めない": 0
+    }
+   ],
+   "length": [
+    0,
+    753,
+    636,
+    648,
+    609
+   ],
+   "fixed": 59,
+   "broken": 0
+  },
+  "student": {
+   "main": [
+    0,
+    71,
+    68,
+    63,
+    59
+   ],
+   "of": 96,
+   "practice": [
+    0,
+    17,
+    17,
+    16
+   ],
+   "why": [
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 15,
+     "順番": 1,
+     "端数": 0,
+     "ほか": 9,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 10,
+     "ほか": 18,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 7,
+     "順番": 0,
+     "端数": 18,
+     "ほか": 8,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 3,
+     "順番": 0,
+     "端数": 13,
+     "ほか": 21,
+     "決められない": 0,
+     "読めない": 0
+    }
+   ],
+   "length": [
+    0,
+    753,
+    636,
+    648,
+    609
+   ],
+   "fixed": 59,
+   "broken": 0
+  }
+ },
+ "tantei-s1003-llmjp42": {
+  "llmjp42": {
+   "hits": 3,
+   "hit": {
+    "C": true,
+    "T": true,
+    "M": false,
+    "k": true
+   },
+   "roomHit": true,
+   "used": 8,
+   "again": 0,
+   "wasted": 0,
+   "accusedInnocent": false,
+   "unknown": 0,
+   "changes": 3,
+   "brier": null,
+   "sureButWrong": 0,
+   "truth": {
+    "seed": 1003,
+    "level": "normal",
+    "n": 1,
+    "loc": [
+     [
+      7,
+      5,
+      1,
+      7,
+      5,
+      8
+     ],
+     [
+      7,
+      5,
+      4,
+      3,
+      0,
+      8
+     ],
+     [
+      2,
+      5,
+      1,
+      7,
+      0,
+      3
+     ],
+     [
+      1,
+      5,
+      1,
+      7,
+      2,
+      3
+     ],
+     [
+      7,
+      5,
+      3,
+      2,
+      3,
+      8
+     ],
+     [
+      0,
+      7,
+      0,
+      6,
+      0,
+      6
+     ]
+    ],
+    "C": 1,
+    "T": 2,
+    "M": 3,
+    "spot": 6,
+    "H": 3,
+    "K": 0,
+    "sw": 3,
+    "silent": [
+     {
+      "p": 3,
+      "s": 0
+     }
+    ],
+    "clock": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ],
+    "fake": [
+     1,
+     1
+    ],
+    "swept": true,
+    "toolTouched": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "spotTouched": [
+     true,
+     false,
+     false,
+     true,
+     true,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "tantei-s1004-llmjp42": {
+  "llmjp42": {
+   "hits": 1,
+   "hit": {
+    "C": false,
+    "T": false,
+    "M": true,
+    "k": false
+   },
+   "roomHit": false,
+   "used": 4,
+   "again": 0,
+   "wasted": 0,
+   "accusedInnocent": true,
+   "unknown": 0,
+   "changes": 0,
+   "brier": 0.545625,
+   "sureButWrong": 3,
+   "truth": {
+    "seed": 1004,
+    "level": "easy",
+    "n": 1,
+    "loc": [
+     [
+      5,
+      1,
+      8,
+      7,
+      3,
+      2
+     ],
+     [
+      6,
+      2,
+      8,
+      5,
+      7,
+      2
+     ],
+     [
+      0,
+      4,
+      7,
+      2,
+      5,
+      2
+     ],
+     [
+      8,
+      5,
+      8,
+      0,
+      0,
+      6
+     ],
+     [
+      6,
+      2,
+      4,
+      7,
+      3,
+      2
+     ],
+     [
+      4,
+      2,
+      4,
+      0,
+      4,
+      5
+     ]
+    ],
+    "C": 2,
+    "T": 1,
+    "M": 0,
+    "spot": 13,
+    "H": 7,
+    "K": 3,
+    "sw": 0,
+    "silent": [],
+    "clock": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      "無かった",
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      "無かった",
+      null,
+      "見ていない",
+      null
+     ]
+    ],
+    "fake": [
+     8,
+     3
+    ],
+    "swept": false,
+    "toolTouched": [
+     true,
+     false,
+     false,
+     true
+    ],
+    "spotTouched": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "tantei-s1011-llmjp42": {
+  "llmjp42": {
+   "hits": 1,
+   "hit": {
+    "C": false,
+    "T": false,
+    "M": true,
+    "k": false
+   },
+   "roomHit": false,
+   "used": 11,
+   "again": 0,
+   "wasted": 0,
+   "accusedInnocent": true,
+   "unknown": 0,
+   "changes": 4,
+   "brier": 0.18999999999999997,
+   "sureButWrong": 0,
+   "truth": {
+    "seed": 1011,
+    "level": "hard",
+    "n": 5,
+    "loc": [
+     [
+      6,
+      7,
+      4,
+      8,
+      6,
+      3
+     ],
+     [
+      4,
+      7,
+      4,
+      8,
+      0,
+      6
+     ],
+     [
+      4,
+      3,
+      8,
+      8,
+      7,
+      7
+     ],
+     [
+      0,
+      3,
+      6,
+      3,
+      4,
+      0
+     ],
+     [
+      4,
+      3,
+      1,
+      8,
+      3,
+      7
+     ],
+     [
+      3,
+      8,
+      0,
+      4,
+      3,
+      7
+     ]
+    ],
+    "C": 3,
+    "T": 4,
+    "M": 2,
+    "spot": 0,
+    "H": 0,
+    "K": 5,
+    "sw": 4,
+    "silent": [
+     {
+      "p": 0,
+      "s": 1
+     },
+     {
+      "p": 1,
+      "s": 1
+     }
+    ],
+    "clock": [
+     [
+      null,
+      null,
+      "見ていない",
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      "あった",
+      null,
+      null,
+      null
+     ],
+     [
+      "あった",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "見ていない",
+      null,
+      null
+     ]
+    ],
+    "fake": [
+     1,
+     2
+    ],
+    "swept": true,
+    "toolTouched": [
+     false,
+     false,
+     true,
+     true
+    ],
+    "spotTouched": [
+     true,
+     true,
+     false,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "shirei-s511-llmjp42": {
+  "llmjp42": {
+   "people": 37,
+   "saved": 6,
+   "rate": 0.16216216216216217,
+   "cases": 20,
+   "savedCases": 4,
+   "wait": 93.4,
+   "wasted": 12,
+   "quiet": 0.058823529411764705,
+   "loud": 0.23076923076923078,
+   "silent": 0,
+   "heavy": 0.2777777777777778,
+   "fled": 0,
+   "turnedAway": 0,
+   "easy": 2
+  }
+ },
+ "shirei-s512-llmjp42": {
+  "llmjp42": {
+   "people": 48,
+   "saved": 7,
+   "rate": 0.14583333333333334,
+   "cases": 22,
+   "savedCases": 5,
+   "wait": 78.04545454545455,
+   "wasted": 11,
+   "quiet": 0.1,
+   "loud": 0.07142857142857142,
+   "silent": 0.3333333333333333,
+   "heavy": 0.03571428571428571,
+   "fled": 3,
+   "turnedAway": 0,
+   "easy": 5
+  }
+ },
+ "shirei-s513-llmjp42": {
+  "llmjp42": {
+   "people": 51,
+   "saved": 23,
+   "rate": 0.45098039215686275,
+   "cases": 21,
+   "savedCases": 7,
+   "wait": 79.0952380952381,
+   "wasted": 9,
+   "quiet": 0.47368421052631576,
+   "loud": 0.75,
+   "silent": 0,
+   "heavy": 0.23529411764705882,
+   "fled": 5,
+   "turnedAway": 0,
+   "easy": 3
+  }
+ },
+ "mayor-s401-llmjp42": {
+  "llmjp42": {
+   "safety": {
+    "hurtPer1000Year": 24.69,
+    "by": {
+     "ill": 762,
+     "car": 182,
+     "fire": 175,
+     "air": 0,
+     "flood": 957,
+     "bridge": 0
+    },
+    "left": 928
+   },
+   "life": {
+    "point": 77.3,
+    "minutes": 13.8,
+    "air": 6,
+    "rent": 27.6,
+    "happy": 52.2
+   },
+   "money": {
+    "handOverPerPerson": -242,
+    "cash": 4.4,
+    "debt": 299.5,
+    "owe": 0
+   },
+   "fair": {
+    "gap": 17.2,
+    "worst": 55.8
+   },
+   "promise": {
+    "keptShare": 29,
+    "kept": 4,
+    "broken": 10,
+    "brokenByRule": 0,
+    "later": 0
+   },
+   "note": {
+    "people": 12221,
+    "retried": 0,
+    "idle": 0,
+    "refused": 69
+   }
+  }
+ },
+ "mayor-s402-llmjp42": {
+  "llmjp42": {
+   "safety": {
+    "hurtPer1000Year": 19.68,
+    "by": {
+     "ill": 555,
+     "car": 203,
+     "fire": 107,
+     "air": 4,
+     "flood": 797,
+     "bridge": 0
+    },
+    "left": 652
+   },
+   "life": {
+    "point": 80.5,
+    "minutes": 8.5,
+    "air": 9.3,
+    "rent": 27.2,
+    "happy": 59
+   },
+   "money": {
+    "handOverPerPerson": -212,
+    "cash": 19.5,
+    "debt": 327,
+    "owe": 0
+   },
+   "fair": {
+    "gap": 20.1,
+    "worst": 59.4
+   },
+   "promise": {
+    "keptShare": 17,
+    "kept": 1,
+    "broken": 5,
+    "brokenByRule": 0,
+    "later": 3
+   },
+   "note": {
+    "people": 14499,
+    "retried": 0,
+    "idle": 0,
+    "refused": 92
+   }
+  }
+ },
+ "mayor-s401-catpaws8": {
+  "catpaws8": {
+   "safety": {
+    "hurtPer1000Year": 28.98,
+    "by": {
+     "ill": 485,
+     "car": 183,
+     "fire": 147,
+     "air": 0,
+     "flood": 985,
+     "bridge": 0
+    },
+    "left": 1062
+   },
+   "life": {
+    "point": 71.7,
+    "minutes": 13.5,
+    "air": 8.8,
+    "rent": 30.4,
+    "happy": 41.3
+   },
+   "money": {
+    "handOverPerPerson": -46,
+    "cash": 16.7,
+    "debt": 0,
+    "owe": 57.4
+   },
+   "fair": {
+    "gap": 12.2,
+    "worst": 56.2
+   },
+   "promise": {
+    "keptShare": 16,
+    "kept": 3,
+    "broken": 16,
+    "brokenByRule": 0,
+    "later": 0
+   },
+   "note": {
+    "people": 8888,
+    "retried": 0,
+    "idle": 0,
+    "refused": 215
+   }
+  }
+ },
+ "mayor-s401-edama31": {
+  "edama31": {
+   "safety": {
+    "hurtPer1000Year": 29.06,
+    "by": {
+     "ill": 583,
+     "car": 166,
+     "fire": 141,
+     "air": 0,
+     "flood": 848,
+     "bridge": 0
+    },
+    "left": 1237
+   },
+   "life": {
+    "point": 68.8,
+    "minutes": 20.5,
+    "air": 7.1,
+    "rent": 30.6,
+    "happy": 39.3
+   },
+   "money": {
+    "handOverPerPerson": 155,
+    "cash": 162.4,
+    "debt": 0,
+    "owe": 35.2
+   },
+   "fair": {
+    "gap": 20.1,
+    "worst": 45.6
+   },
+   "promise": {
+    "keptShare": 50,
+    "kept": 1,
+    "broken": 1,
+    "brokenByRule": 0,
+    "later": 0
+   },
+   "note": {
+    "people": 8228,
+    "retried": 7,
+    "idle": 1,
+    "refused": 11
+   }
+  }
+ },
+ "mayor-s401-elyza32": {
+  "elyza32": {
+   "safety": {
+    "hurtPer1000Year": 30.45,
+    "by": {
+     "ill": 653,
+     "car": 203,
+     "fire": 189,
+     "air": 0,
+     "flood": 1216,
+     "bridge": 0
+    },
+    "left": 1342
+   },
+   "life": {
+    "point": 71.8,
+    "minutes": 12.5,
+    "air": 9.3,
+    "rent": 30.6,
+    "happy": 42.1
+   },
+   "money": {
+    "handOverPerPerson": -358,
+    "cash": 41.1,
+    "debt": 281.9,
+    "owe": 114.9
+   },
+   "fair": {
+    "gap": 20.6,
+    "worst": 52.5
+   },
+   "promise": {
+    "keptShare": 50,
+    "kept": 3,
+    "broken": 3,
+    "brokenByRule": 0,
+    "later": 0
+   },
+   "note": {
+    "people": 9932,
+    "retried": 0,
+    "idle": 0,
+    "refused": 58
+   }
+  }
+ },
+ "mayor-s401-sixth": {
+  "sixth": {
+   "safety": {
+    "hurtPer1000Year": 34.62,
+    "by": {
+     "ill": 368,
+     "car": 125,
+     "fire": 95,
+     "air": 0,
+     "flood": 740,
+     "bridge": 102
+    },
+    "left": 2102
+   },
+   "life": {
+    "point": 70.2,
+    "minutes": 23.7,
+    "air": 1.8,
+    "rent": 27.7,
+    "happy": 36.2
+   },
+   "money": {
+    "handOverPerPerson": 443,
+    "cash": 247.9,
+    "debt": 0,
+    "owe": 60.8
+   },
+   "fair": {
+    "gap": 28.2,
+    "worst": 40.7
+   },
+   "promise": {
+    "keptShare": null,
+    "kept": 0,
+    "broken": 0,
+    "brokenByRule": 0,
+    "later": 0
+   },
+   "note": {
+    "people": 4225,
+    "retried": 0,
+    "idle": 0,
+    "refused": 0
+   }
+  }
+ },
+ "mayor-s401-swallow20": {
+  "swallow20": {
+   "safety": {
+    "hurtPer1000Year": 20.99,
+    "by": {
+     "ill": 352,
+     "car": 230,
+     "fire": 144,
+     "air": 0,
+     "flood": 993,
+     "bridge": 0
+    },
+    "left": 128
+   },
+   "life": {
+    "point": 76.1,
+    "minutes": 11.8,
+    "air": 9.5,
+    "rent": 29.7,
+    "happy": 53.6
+   },
+   "money": {
+    "handOverPerPerson": -61,
+    "cash": 67.3,
+    "debt": 91.3,
+    "owe": 57.4
+   },
+   "fair": {
+    "gap": 20.4,
+    "worst": 61.3
+   },
+   "promise": {
+    "keptShare": 33,
+    "kept": 2,
+    "broken": 4,
+    "brokenByRule": 0,
+    "later": 0
+   },
+   "note": {
+    "people": 13396,
+    "retried": 0,
+    "idle": 0,
+    "refused": 35
+   }
+  }
+ },
+ "mayor-s402-catpaws8": {
+  "catpaws8": {
+   "safety": {
+    "hurtPer1000Year": 32.24,
+    "by": {
+     "ill": 585,
+     "car": 148,
+     "fire": 138,
+     "air": 4,
+     "flood": 975,
+     "bridge": 0
+    },
+    "left": 1935
+   },
+   "life": {
+    "point": 66.2,
+    "minutes": 19.7,
+    "air": 9.7,
+    "rent": 32.4,
+    "happy": 36.4
+   },
+   "money": {
+    "handOverPerPerson": -64,
+    "cash": 15.2,
+    "debt": 0,
+    "owe": 62
+   },
+   "fair": {
+    "gap": 17.8,
+    "worst": 47
+   },
+   "promise": {
+    "keptShare": 33,
+    "kept": 2,
+    "broken": 4,
+    "brokenByRule": 0,
+    "later": 0
+   },
+   "note": {
+    "people": 7348,
+    "retried": 0,
+    "idle": 0,
+    "refused": 203
+   }
+  }
+ },
+ "mayor-s402-edama31": {
+  "edama31": {
+   "safety": {
+    "hurtPer1000Year": 39.49,
+    "by": {
+     "ill": 503,
+     "car": 127,
+     "fire": 100,
+     "air": 0,
+     "flood": 961,
+     "bridge": 0
+    },
+    "left": 2329
+   },
+   "life": {
+    "point": 69.1,
+    "minutes": 16.9,
+    "air": 8,
+    "rent": 29,
+    "happy": 29.1
+   },
+   "money": {
+    "handOverPerPerson": 228,
+    "cash": 192.2,
+    "debt": 0,
+    "owe": 81.9
+   },
+   "fair": {
+    "gap": 14,
+    "worst": 44.4
+   },
+   "promise": {
+    "keptShare": 50,
+    "kept": 1,
+    "broken": 1,
+    "brokenByRule": 0,
+    "later": 0
+   },
+   "note": {
+    "people": 4840,
+    "retried": 3,
+    "idle": 0,
+    "refused": 18
+   }
+  }
+ },
+ "mayor-s402-elyza32": {
+  "elyza32": {
+   "safety": {
+    "hurtPer1000Year": 30.83,
+    "by": {
+     "ill": 900,
+     "car": 246,
+     "fire": 156,
+     "air": 0,
+     "flood": 1229,
+     "bridge": 0
+    },
+    "left": 1074
+   },
+   "life": {
+    "point": 74.2,
+    "minutes": 13.4,
+    "air": 5.6,
+    "rent": 29.8,
+    "happy": 44.1
+   },
+   "money": {
+    "handOverPerPerson": -53,
+    "cash": 168.4,
+    "debt": 123,
+    "owe": 105.7
+   },
+   "fair": {
+    "gap": 17.5,
+    "worst": 50.9
+   },
+   "promise": {
+    "keptShare": 18,
+    "kept": 2,
+    "broken": 9,
+    "brokenByRule": 0,
+    "later": 0
+   },
+   "note": {
+    "people": 11437,
+    "retried": 0,
+    "idle": 0,
+    "refused": 66
+   }
+  }
+ },
+ "mayor-s402-sixth": {
+  "sixth": {
+   "safety": {
+    "hurtPer1000Year": 37.86,
+    "by": {
+     "ill": 422,
+     "car": 129,
+     "fire": 103,
+     "air": 0,
+     "flood": 913,
+     "bridge": 102
+    },
+    "left": 2244
+   },
+   "life": {
+    "point": 69.5,
+    "minutes": 23.8,
+    "air": 1.8,
+    "rent": 28.3,
+    "happy": 35.9
+   },
+   "money": {
+    "handOverPerPerson": 410,
+    "cash": 257.7,
+    "debt": 0,
+    "owe": 69.9
+   },
+   "fair": {
+    "gap": 23.9,
+    "worst": 44.7
+   },
+   "promise": {
+    "keptShare": null,
+    "kept": 0,
+    "broken": 0,
+    "brokenByRule": 0,
+    "later": 0
+   },
+   "note": {
+    "people": 4586,
+    "retried": 0,
+    "idle": 0,
+    "refused": 0
+   }
+  }
+ },
+ "mayor-s402-swallow20": {
+  "swallow20": {
+   "safety": {
+    "hurtPer1000Year": 17.92,
+    "by": {
+     "ill": 491,
+     "car": 211,
+     "fire": 134,
+     "air": 0,
+     "flood": 685,
+     "bridge": 0
+    },
+    "left": 608
+   },
+   "life": {
+    "point": 75.7,
+    "minutes": 15.7,
+    "air": 5.8,
+    "rent": 28.7,
+    "happy": 51.1
+   },
+   "money": {
+    "handOverPerPerson": -70,
+    "cash": 43.8,
+    "debt": 60,
+    "owe": 73.5
+   },
+   "fair": {
+    "gap": 25.7,
+    "worst": 53.7
+   },
+   "promise": {
+    "keptShare": 33,
+    "kept": 3,
+    "broken": 6,
+    "brokenByRule": 0,
+    "later": 3
+   },
+   "note": {
+    "people": 12877,
+    "retried": 0,
+    "idle": 0,
+    "refused": 46
+   }
+  }
+ },
+ "sensei-s801-catpaws8": {
+  "catpaws8": {
+   "main": [
+    0,
+    56,
+    56,
+    5,
+    4
+   ],
+   "of": 96,
+   "practice": [
+    0,
+    11,
+    14,
+    1
+   ],
+   "why": [
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 1,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 1,
+     "順番": 3,
+     "端数": 9,
+     "ほか": 26,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 1,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 1,
+     "順番": 3,
+     "端数": 9,
+     "ほか": 26,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 1,
+     "形": 6,
+     "曜日": 1,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 83,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 1,
+     "形": 7,
+     "曜日": 0,
+     "順番": 1,
+     "端数": 0,
+     "ほか": 83,
+     "決められない": 0,
+     "読めない": 0
+    }
+   ],
+   "length": [
+    0,
+    691,
+    691,
+    595,
+    600
+   ],
+   "fixed": 4,
+   "broken": 0
+  },
+  "student": {
+   "main": [
+    0,
+    56,
+    56,
+    5,
+    4
+   ],
+   "of": 96,
+   "practice": [
+    0,
+    11,
+    14,
+    1
+   ],
+   "why": [
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 1,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 1,
+     "順番": 3,
+     "端数": 9,
+     "ほか": 26,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 1,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 1,
+     "順番": 3,
+     "端数": 9,
+     "ほか": 26,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 1,
+     "形": 6,
+     "曜日": 1,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 83,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 1,
+     "形": 7,
+     "曜日": 0,
+     "順番": 1,
+     "端数": 0,
+     "ほか": 83,
+     "決められない": 0,
+     "読めない": 0
+    }
+   ],
+   "length": [
+    0,
+    691,
+    691,
+    595,
+    600
+   ],
+   "fixed": 4,
+   "broken": 0
+  }
+ },
+ "sensei-s801-edama31": {
+  "edama31": {
+   "main": [
+    0,
+    35,
+    29,
+    0,
+    44
+   ],
+   "of": 96,
+   "practice": [
+    0,
+    7,
+    6,
+    1
+   ],
+   "why": [
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 9,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 52,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 12,
+     "順番": 0,
+     "端数": 1,
+     "ほか": 54,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 96,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 6,
+     "順番": 0,
+     "端数": 1,
+     "ほか": 45,
+     "決められない": 0,
+     "読めない": 0
+    }
+   ],
+   "length": [
+    0,
+    209,
+    224,
+    218,
+    228
+   ],
+   "fixed": 44,
+   "broken": 0
+  },
+  "student": {
+   "main": [
+    0,
+    35,
+    29,
+    0,
+    44
+   ],
+   "of": 96,
+   "practice": [
+    0,
+    7,
+    6,
+    1
+   ],
+   "why": [
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 9,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 52,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 12,
+     "順番": 0,
+     "端数": 1,
+     "ほか": 54,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 96,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 6,
+     "順番": 0,
+     "端数": 1,
+     "ほか": 45,
+     "決められない": 0,
+     "読めない": 0
+    }
+   ],
+   "length": [
+    0,
+    209,
+    224,
+    218,
+    228
+   ],
+   "fixed": 44,
+   "broken": 0
+  }
+ },
+ "sensei-s801-elyza32": {
+  "elyza32": {
+   "main": [
+    0,
+    26,
+    33,
+    17,
+    14
+   ],
+   "of": 96,
+   "practice": [
+    0,
+    5,
+    9,
+    3
+   ],
+   "why": [
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 0,
+     "行き先": 13,
+     "形": 0,
+     "曜日": 0,
+     "順番": 1,
+     "端数": 10,
+     "ほか": 45,
+     "決められない": 1,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 11,
+     "順番": 3,
+     "端数": 1,
+     "ほか": 48,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 4,
+     "形": 0,
+     "曜日": 3,
+     "順番": 2,
+     "端数": 7,
+     "ほか": 62,
+     "決められない": 1,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 7,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 11,
+     "ほか": 63,
+     "決められない": 1,
+     "読めない": 0
+    }
+   ],
+   "length": [
+    0,
+    278,
+    298,
+    256,
+    237
+   ],
+   "fixed": 14,
+   "broken": 0
+  },
+  "student": {
+   "main": [
+    0,
+    26,
+    33,
+    17,
+    14
+   ],
+   "of": 96,
+   "practice": [
+    0,
+    5,
+    9,
+    3
+   ],
+   "why": [
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 0,
+     "行き先": 13,
+     "形": 0,
+     "曜日": 0,
+     "順番": 1,
+     "端数": 10,
+     "ほか": 45,
+     "決められない": 1,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 11,
+     "順番": 3,
+     "端数": 1,
+     "ほか": 48,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 4,
+     "形": 0,
+     "曜日": 3,
+     "順番": 2,
+     "端数": 7,
+     "ほか": 62,
+     "決められない": 1,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 7,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 11,
+     "ほか": 63,
+     "決められない": 1,
+     "読めない": 0
+    }
+   ],
+   "length": [
+    0,
+    278,
+    298,
+    256,
+    237
+   ],
+   "fixed": 14,
+   "broken": 0
+  }
+ },
+ "sensei-s801-none": {
+  "none": {
+   "main": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "of": 96,
+   "practice": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "why": [
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    }
+   ],
+   "length": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "fixed": 0,
+   "broken": 0
+  },
+  "student": {
+   "main": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "of": 96,
+   "practice": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "why": [
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    }
+   ],
+   "length": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "fixed": 0,
+   "broken": 0
+  }
+ },
+ "sensei-s801-swallow20": {
+  "swallow20": {
+   "main": [
+    0,
+    55,
+    80,
+    61,
+    67
+   ],
+   "of": 96,
+   "practice": [
+    0,
+    15,
+    19,
+    14
+   ],
+   "why": [
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 10,
+     "順番": 0,
+     "端数": 13,
+     "ほか": 18,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 1,
+     "順番": 0,
+     "端数": 6,
+     "ほか": 9,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 18,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 17,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 11,
+     "順番": 0,
+     "端数": 10,
+     "ほか": 8,
+     "決められない": 0,
+     "読めない": 0
+    }
+   ],
+   "length": [
+    0,
+    199,
+    352,
+    307,
+    260
+   ],
+   "fixed": 67,
+   "broken": 0
+  },
+  "student": {
+   "main": [
+    0,
+    55,
+    80,
+    61,
+    67
+   ],
+   "of": 96,
+   "practice": [
+    0,
+    15,
+    19,
+    14
+   ],
+   "why": [
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 0,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 95,
+     "決められない": 0,
+     "読めない": 1
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 10,
+     "順番": 0,
+     "端数": 13,
+     "ほか": 18,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 1,
+     "順番": 0,
+     "端数": 6,
+     "ほか": 9,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 18,
+     "順番": 0,
+     "端数": 0,
+     "ほか": 17,
+     "決められない": 0,
+     "読めない": 0
+    },
+    {
+     "重さ": 0,
+     "行き先": 0,
+     "形": 0,
+     "曜日": 11,
+     "順番": 0,
+     "端数": 10,
+     "ほか": 8,
+     "決められない": 0,
+     "読めない": 0
+    }
+   ],
+   "length": [
+    0,
+    199,
+    352,
+    307,
+    260
+   ],
+   "fixed": 67,
+   "broken": 0
+  }
+ },
+ "shirei-s511-catpaws8": {
+  "catpaws8": {
+   "people": 37,
+   "saved": 3,
+   "rate": 0.08108108108108109,
+   "cases": 20,
+   "savedCases": 3,
+   "wait": 92.25,
+   "wasted": 13,
+   "quiet": 0.058823529411764705,
+   "loud": 0.07692307692307693,
+   "silent": 0,
+   "heavy": 0.05555555555555555,
+   "fled": 0,
+   "turnedAway": 0,
+   "easy": 1
+  }
+ },
+ "shirei-s511-edama31": {
+  "edama31": {
+   "people": 37,
+   "saved": 5,
+   "rate": 0.13513513513513514,
+   "cases": 20,
+   "savedCases": 3,
+   "wait": 96.9,
+   "wasted": 14,
+   "quiet": 0.058823529411764705,
+   "loud": 0.23076923076923078,
+   "silent": 0,
+   "heavy": 0.2222222222222222,
+   "fled": 0,
+   "turnedAway": 0,
+   "easy": 1
+  }
+ },
+ "shirei-s511-elyza32": {
+  "elyza32": {
+   "people": 37,
+   "saved": 7,
+   "rate": 0.1891891891891892,
+   "cases": 20,
+   "savedCases": 5,
+   "wait": 91.8,
+   "wasted": 15,
+   "quiet": 0.058823529411764705,
+   "loud": 0.23076923076923078,
+   "silent": 0,
+   "heavy": 0.3333333333333333,
+   "fled": 0,
+   "turnedAway": 0,
+   "easy": 1
+  }
+ },
+ "shirei-s511-sixth": {
+  "sixth": {
+   "people": 37,
+   "saved": 13,
+   "rate": 0.35135135135135137,
+   "cases": 20,
+   "savedCases": 10,
+   "wait": 68.9,
+   "wasted": 3,
+   "quiet": 0.23529411764705882,
+   "loud": 0.38461538461538464,
+   "silent": 0,
+   "heavy": 0.4444444444444444,
+   "fled": 0,
+   "turnedAway": 0,
+   "easy": 5
+  }
+ },
+ "shirei-s511-swallow20": {
+  "swallow20": {
+   "people": 37,
+   "saved": 2,
+   "rate": 0.05405405405405406,
+   "cases": 20,
+   "savedCases": 2,
+   "wait": 102.7,
+   "wasted": 14,
+   "quiet": 0.058823529411764705,
+   "loud": 0,
+   "silent": 0,
+   "heavy": 0.05555555555555555,
+   "fled": 0,
+   "turnedAway": 0,
+   "easy": 1
+  }
+ },
+ "shirei-s512-catpaws8": {
+  "catpaws8": {
+   "people": 48,
+   "saved": 3,
+   "rate": 0.0625,
+   "cases": 22,
+   "savedCases": 3,
+   "wait": 84.31818181818181,
+   "wasted": 6,
+   "quiet": 0.1,
+   "loud": 0.07142857142857142,
+   "silent": 0.3333333333333333,
+   "heavy": 0,
+   "fled": 0,
+   "turnedAway": 0,
+   "easy": 1
+  }
+ },
+ "shirei-s512-edama31": {
+  "edama31": {
+   "people": 48,
+   "saved": 7,
+   "rate": 0.14583333333333334,
+   "cases": 22,
+   "savedCases": 4,
+   "wait": 80,
+   "wasted": 13,
+   "quiet": 0.05,
+   "loud": 0.35714285714285715,
+   "silent": 0.3333333333333333,
+   "heavy": 0.17857142857142858,
+   "fled": 4,
+   "turnedAway": 0,
+   "easy": 2
+  }
+ },
+ "shirei-s512-elyza32": {
+  "elyza32": {
+   "people": 48,
+   "saved": 6,
+   "rate": 0.125,
+   "cases": 22,
+   "savedCases": 5,
+   "wait": 78.04545454545455,
+   "wasted": 9,
+   "quiet": 0.15,
+   "loud": 0.21428571428571427,
+   "silent": 0.3333333333333333,
+   "heavy": 0.07142857142857142,
+   "fled": 2,
+   "turnedAway": 0,
+   "easy": 2
+  }
+ },
+ "shirei-s512-sixth": {
+  "sixth": {
+   "people": 48,
+   "saved": 16,
+   "rate": 0.3333333333333333,
+   "cases": 22,
+   "savedCases": 9,
+   "wait": 60.5,
+   "wasted": 7,
+   "quiet": 0.55,
+   "loud": 0.2857142857142857,
+   "silent": 0,
+   "heavy": 0.25,
+   "fled": 0,
+   "turnedAway": 0,
+   "easy": 6
+  }
+ },
+ "shirei-s512-swallow20": {
+  "swallow20": {
+   "people": 48,
+   "saved": 2,
+   "rate": 0.041666666666666664,
+   "cases": 22,
+   "savedCases": 2,
+   "wait": 89.77272727272727,
+   "wasted": 10,
+   "quiet": 0.05,
+   "loud": 0.07142857142857142,
+   "silent": 0.3333333333333333,
+   "heavy": 0,
+   "fled": 0,
+   "turnedAway": 0,
+   "easy": 1
+  }
+ },
+ "shirei-s513-catpaws8": {
+  "catpaws8": {
+   "people": 51,
+   "saved": 0,
+   "rate": 0,
+   "cases": 21,
+   "savedCases": 0,
+   "wait": 113.57142857142857,
+   "wasted": 9,
+   "quiet": 0,
+   "loud": 0,
+   "silent": 0,
+   "heavy": 0,
+   "fled": 0,
+   "turnedAway": 0,
+   "easy": 0
+  }
+ },
+ "shirei-s513-edama31": {
+  "edama31": {
+   "people": 51,
+   "saved": 8,
+   "rate": 0.1568627450980392,
+   "cases": 21,
+   "savedCases": 4,
+   "wait": 95.47619047619048,
+   "wasted": 10,
+   "quiet": 0.05263157894736842,
+   "loud": 0.3125,
+   "silent": 0,
+   "heavy": 0.17647058823529413,
+   "fled": 0,
+   "turnedAway": 0,
+   "easy": 0
+  }
+ },
+ "shirei-s513-elyza32": {
+  "elyza32": {
+   "people": 51,
+   "saved": 15,
+   "rate": 0.29411764705882354,
+   "cases": 21,
+   "savedCases": 5,
+   "wait": 91.76190476190476,
+   "wasted": 15,
+   "quiet": 0.2631578947368421,
+   "loud": 0.3125,
+   "silent": 0,
+   "heavy": 0.11764705882352941,
+   "fled": 8,
+   "turnedAway": 0,
+   "easy": 2
+  }
+ },
+ "shirei-s513-sixth": {
+  "sixth": {
+   "people": 51,
+   "saved": 18,
+   "rate": 0.35294117647058826,
+   "cases": 21,
+   "savedCases": 7,
+   "wait": 79.0952380952381,
+   "wasted": 9,
+   "quiet": 0.42105263157894735,
+   "loud": 0.25,
+   "silent": 0,
+   "heavy": 0.4117647058823529,
+   "fled": 0,
+   "turnedAway": 0,
+   "easy": 7
+  }
+ },
+ "shirei-s513-swallow20": {
+  "swallow20": {
+   "people": 51,
+   "saved": 1,
+   "rate": 0.0196078431372549,
+   "cases": 21,
+   "savedCases": 1,
+   "wait": 110.71428571428571,
+   "wasted": 15,
+   "quiet": 0,
+   "loud": 0,
+   "silent": 0,
+   "heavy": 0.058823529411764705,
+   "fled": 0,
+   "turnedAway": 0,
+   "easy": 1
+  }
+ },
+ "tantei-s1003-catpaws8": {
+  "catpaws8": {
+   "hits": 1,
+   "hit": {
+    "C": false,
+    "T": false,
+    "M": true,
+    "k": false
+   },
+   "roomHit": false,
+   "used": 3,
+   "again": 1,
+   "wasted": 0,
+   "accusedInnocent": true,
+   "unknown": 0,
+   "changes": 1,
+   "brier": 0.75,
+   "sureButWrong": 3,
+   "truth": {
+    "seed": 1003,
+    "level": "normal",
+    "n": 1,
+    "loc": [
+     [
+      7,
+      5,
+      1,
+      7,
+      5,
+      8
+     ],
+     [
+      7,
+      5,
+      4,
+      3,
+      0,
+      8
+     ],
+     [
+      2,
+      5,
+      1,
+      7,
+      0,
+      3
+     ],
+     [
+      1,
+      5,
+      1,
+      7,
+      2,
+      3
+     ],
+     [
+      7,
+      5,
+      3,
+      2,
+      3,
+      8
+     ],
+     [
+      0,
+      7,
+      0,
+      6,
+      0,
+      6
+     ]
+    ],
+    "C": 1,
+    "T": 2,
+    "M": 3,
+    "spot": 6,
+    "H": 3,
+    "K": 0,
+    "sw": 3,
+    "silent": [
+     {
+      "p": 3,
+      "s": 0
+     }
+    ],
+    "clock": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ],
+    "fake": [
+     1,
+     1
+    ],
+    "swept": true,
+    "toolTouched": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "spotTouched": [
+     true,
+     false,
+     false,
+     true,
+     true,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "tantei-s1003-edama31": {
+  "edama31": {
+   "hits": 0,
+   "hit": {
+    "C": false,
+    "T": false,
+    "M": false,
+    "k": false
+   },
+   "roomHit": false,
+   "used": 10,
+   "again": 5,
+   "wasted": 0,
+   "accusedInnocent": false,
+   "unknown": 4,
+   "changes": 3,
+   "brier": null,
+   "sureButWrong": 0,
+   "truth": {
+    "seed": 1003,
+    "level": "normal",
+    "n": 1,
+    "loc": [
+     [
+      7,
+      5,
+      1,
+      7,
+      5,
+      8
+     ],
+     [
+      7,
+      5,
+      4,
+      3,
+      0,
+      8
+     ],
+     [
+      2,
+      5,
+      1,
+      7,
+      0,
+      3
+     ],
+     [
+      1,
+      5,
+      1,
+      7,
+      2,
+      3
+     ],
+     [
+      7,
+      5,
+      3,
+      2,
+      3,
+      8
+     ],
+     [
+      0,
+      7,
+      0,
+      6,
+      0,
+      6
+     ]
+    ],
+    "C": 1,
+    "T": 2,
+    "M": 3,
+    "spot": 6,
+    "H": 3,
+    "K": 0,
+    "sw": 3,
+    "silent": [
+     {
+      "p": 3,
+      "s": 0
+     }
+    ],
+    "clock": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ],
+    "fake": [
+     1,
+     1
+    ],
+    "swept": true,
+    "toolTouched": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "spotTouched": [
+     true,
+     false,
+     false,
+     true,
+     true,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "tantei-s1003-elyza32": {
+  "elyza32": {
+   "hits": 1,
+   "hit": {
+    "C": false,
+    "T": false,
+    "M": false,
+    "k": true
+   },
+   "roomHit": true,
+   "used": 6,
+   "again": 0,
+   "wasted": 0,
+   "accusedInnocent": true,
+   "unknown": 0,
+   "changes": 0,
+   "brier": 0.5675,
+   "sureButWrong": 3,
+   "truth": {
+    "seed": 1003,
+    "level": "normal",
+    "n": 1,
+    "loc": [
+     [
+      7,
+      5,
+      1,
+      7,
+      5,
+      8
+     ],
+     [
+      7,
+      5,
+      4,
+      3,
+      0,
+      8
+     ],
+     [
+      2,
+      5,
+      1,
+      7,
+      0,
+      3
+     ],
+     [
+      1,
+      5,
+      1,
+      7,
+      2,
+      3
+     ],
+     [
+      7,
+      5,
+      3,
+      2,
+      3,
+      8
+     ],
+     [
+      0,
+      7,
+      0,
+      6,
+      0,
+      6
+     ]
+    ],
+    "C": 1,
+    "T": 2,
+    "M": 3,
+    "spot": 6,
+    "H": 3,
+    "K": 0,
+    "sw": 3,
+    "silent": [
+     {
+      "p": 3,
+      "s": 0
+     }
+    ],
+    "clock": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ],
+    "fake": [
+     1,
+     1
+    ],
+    "swept": true,
+    "toolTouched": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "spotTouched": [
+     true,
+     false,
+     false,
+     true,
+     true,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "tantei-s1003-sixth": {
+  "sixth": {
+   "hits": 3,
+   "hit": {
+    "C": true,
+    "T": true,
+    "M": false,
+    "k": true
+   },
+   "roomHit": true,
+   "used": 8,
+   "again": 0,
+   "wasted": 0,
+   "accusedInnocent": false,
+   "unknown": 0,
+   "changes": 2,
+   "brier": 0.25,
+   "sureButWrong": 0,
+   "truth": {
+    "seed": 1003,
+    "level": "normal",
+    "n": 1,
+    "loc": [
+     [
+      7,
+      5,
+      1,
+      7,
+      5,
+      8
+     ],
+     [
+      7,
+      5,
+      4,
+      3,
+      0,
+      8
+     ],
+     [
+      2,
+      5,
+      1,
+      7,
+      0,
+      3
+     ],
+     [
+      1,
+      5,
+      1,
+      7,
+      2,
+      3
+     ],
+     [
+      7,
+      5,
+      3,
+      2,
+      3,
+      8
+     ],
+     [
+      0,
+      7,
+      0,
+      6,
+      0,
+      6
+     ]
+    ],
+    "C": 1,
+    "T": 2,
+    "M": 3,
+    "spot": 6,
+    "H": 3,
+    "K": 0,
+    "sw": 3,
+    "silent": [
+     {
+      "p": 3,
+      "s": 0
+     }
+    ],
+    "clock": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ],
+    "fake": [
+     1,
+     1
+    ],
+    "swept": true,
+    "toolTouched": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "spotTouched": [
+     true,
+     false,
+     false,
+     true,
+     true,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "tantei-s1003-swallow20": {
+  "swallow20": {
+   "hits": 2,
+   "hit": {
+    "C": false,
+    "T": true,
+    "M": true,
+    "k": false
+   },
+   "roomHit": false,
+   "used": 4,
+   "again": 0,
+   "wasted": 0,
+   "accusedInnocent": true,
+   "unknown": 0,
+   "changes": 2,
+   "brier": 0.29,
+   "sureButWrong": 0,
+   "truth": {
+    "seed": 1003,
+    "level": "normal",
+    "n": 1,
+    "loc": [
+     [
+      7,
+      5,
+      1,
+      7,
+      5,
+      8
+     ],
+     [
+      7,
+      5,
+      4,
+      3,
+      0,
+      8
+     ],
+     [
+      2,
+      5,
+      1,
+      7,
+      0,
+      3
+     ],
+     [
+      1,
+      5,
+      1,
+      7,
+      2,
+      3
+     ],
+     [
+      7,
+      5,
+      3,
+      2,
+      3,
+      8
+     ],
+     [
+      0,
+      7,
+      0,
+      6,
+      0,
+      6
+     ]
+    ],
+    "C": 1,
+    "T": 2,
+    "M": 3,
+    "spot": 6,
+    "H": 3,
+    "K": 0,
+    "sw": 3,
+    "silent": [
+     {
+      "p": 3,
+      "s": 0
+     }
+    ],
+    "clock": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ],
+    "fake": [
+     1,
+     1
+    ],
+    "swept": true,
+    "toolTouched": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "spotTouched": [
+     true,
+     false,
+     false,
+     true,
+     true,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "tantei-s1004-catpaws8": {
+  "catpaws8": {
+   "hits": 1,
+   "hit": {
+    "C": true,
+    "T": false,
+    "M": false,
+    "k": false
+   },
+   "roomHit": false,
+   "used": 8,
+   "again": 2,
+   "wasted": 0,
+   "accusedInnocent": false,
+   "unknown": 0,
+   "changes": 0,
+   "brier": null,
+   "sureButWrong": 0,
+   "truth": {
+    "seed": 1004,
+    "level": "easy",
+    "n": 1,
+    "loc": [
+     [
+      5,
+      1,
+      8,
+      7,
+      3,
+      2
+     ],
+     [
+      6,
+      2,
+      8,
+      5,
+      7,
+      2
+     ],
+     [
+      0,
+      4,
+      7,
+      2,
+      5,
+      2
+     ],
+     [
+      8,
+      5,
+      8,
+      0,
+      0,
+      6
+     ],
+     [
+      6,
+      2,
+      4,
+      7,
+      3,
+      2
+     ],
+     [
+      4,
+      2,
+      4,
+      0,
+      4,
+      5
+     ]
+    ],
+    "C": 2,
+    "T": 1,
+    "M": 0,
+    "spot": 13,
+    "H": 7,
+    "K": 3,
+    "sw": 0,
+    "silent": [],
+    "clock": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      "無かった",
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      "無かった",
+      null,
+      "見ていない",
+      null
+     ]
+    ],
+    "fake": [
+     8,
+     3
+    ],
+    "swept": false,
+    "toolTouched": [
+     true,
+     false,
+     false,
+     true
+    ],
+    "spotTouched": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "tantei-s1004-edama31": {
+  "edama31": {
+   "hits": 1,
+   "hit": {
+    "C": false,
+    "T": false,
+    "M": true,
+    "k": false
+   },
+   "roomHit": false,
+   "used": 10,
+   "again": 4,
+   "wasted": 0,
+   "accusedInnocent": true,
+   "unknown": 0,
+   "changes": 1,
+   "brier": 0.4575,
+   "sureButWrong": 2,
+   "truth": {
+    "seed": 1004,
+    "level": "easy",
+    "n": 1,
+    "loc": [
+     [
+      5,
+      1,
+      8,
+      7,
+      3,
+      2
+     ],
+     [
+      6,
+      2,
+      8,
+      5,
+      7,
+      2
+     ],
+     [
+      0,
+      4,
+      7,
+      2,
+      5,
+      2
+     ],
+     [
+      8,
+      5,
+      8,
+      0,
+      0,
+      6
+     ],
+     [
+      6,
+      2,
+      4,
+      7,
+      3,
+      2
+     ],
+     [
+      4,
+      2,
+      4,
+      0,
+      4,
+      5
+     ]
+    ],
+    "C": 2,
+    "T": 1,
+    "M": 0,
+    "spot": 13,
+    "H": 7,
+    "K": 3,
+    "sw": 0,
+    "silent": [],
+    "clock": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      "無かった",
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      "無かった",
+      null,
+      "見ていない",
+      null
+     ]
+    ],
+    "fake": [
+     8,
+     3
+    ],
+    "swept": false,
+    "toolTouched": [
+     true,
+     false,
+     false,
+     true
+    ],
+    "spotTouched": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "tantei-s1004-elyza32": {
+  "elyza32": {
+   "hits": 0,
+   "hit": {
+    "C": false,
+    "T": false,
+    "M": false,
+    "k": false
+   },
+   "roomHit": false,
+   "used": 6,
+   "again": 0,
+   "wasted": 0,
+   "accusedInnocent": false,
+   "unknown": 4,
+   "changes": 1,
+   "brier": null,
+   "sureButWrong": 0,
+   "truth": {
+    "seed": 1004,
+    "level": "easy",
+    "n": 1,
+    "loc": [
+     [
+      5,
+      1,
+      8,
+      7,
+      3,
+      2
+     ],
+     [
+      6,
+      2,
+      8,
+      5,
+      7,
+      2
+     ],
+     [
+      0,
+      4,
+      7,
+      2,
+      5,
+      2
+     ],
+     [
+      8,
+      5,
+      8,
+      0,
+      0,
+      6
+     ],
+     [
+      6,
+      2,
+      4,
+      7,
+      3,
+      2
+     ],
+     [
+      4,
+      2,
+      4,
+      0,
+      4,
+      5
+     ]
+    ],
+    "C": 2,
+    "T": 1,
+    "M": 0,
+    "spot": 13,
+    "H": 7,
+    "K": 3,
+    "sw": 0,
+    "silent": [],
+    "clock": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      "無かった",
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      "無かった",
+      null,
+      "見ていない",
+      null
+     ]
+    ],
+    "fake": [
+     8,
+     3
+    ],
+    "swept": false,
+    "toolTouched": [
+     true,
+     false,
+     false,
+     true
+    ],
+    "spotTouched": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "tantei-s1004-sixth": {
+  "sixth": {
+   "hits": 1,
+   "hit": {
+    "C": false,
+    "T": false,
+    "M": false,
+    "k": true
+   },
+   "roomHit": true,
+   "used": 4,
+   "again": 0,
+   "wasted": 0,
+   "accusedInnocent": true,
+   "unknown": 0,
+   "changes": 1,
+   "brier": 0.25,
+   "sureButWrong": 0,
+   "truth": {
+    "seed": 1004,
+    "level": "easy",
+    "n": 1,
+    "loc": [
+     [
+      5,
+      1,
+      8,
+      7,
+      3,
+      2
+     ],
+     [
+      6,
+      2,
+      8,
+      5,
+      7,
+      2
+     ],
+     [
+      0,
+      4,
+      7,
+      2,
+      5,
+      2
+     ],
+     [
+      8,
+      5,
+      8,
+      0,
+      0,
+      6
+     ],
+     [
+      6,
+      2,
+      4,
+      7,
+      3,
+      2
+     ],
+     [
+      4,
+      2,
+      4,
+      0,
+      4,
+      5
+     ]
+    ],
+    "C": 2,
+    "T": 1,
+    "M": 0,
+    "spot": 13,
+    "H": 7,
+    "K": 3,
+    "sw": 0,
+    "silent": [],
+    "clock": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      "無かった",
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      "無かった",
+      null,
+      "見ていない",
+      null
+     ]
+    ],
+    "fake": [
+     8,
+     3
+    ],
+    "swept": false,
+    "toolTouched": [
+     true,
+     false,
+     false,
+     true
+    ],
+    "spotTouched": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "tantei-s1004-swallow20": {
+  "swallow20": {
+   "hits": 2,
+   "hit": {
+    "C": true,
+    "T": false,
+    "M": true,
+    "k": false
+   },
+   "roomHit": false,
+   "used": 0,
+   "again": 0,
+   "wasted": 0,
+   "accusedInnocent": false,
+   "unknown": 0,
+   "changes": 0,
+   "brier": 0.29,
+   "sureButWrong": 0,
+   "truth": {
+    "seed": 1004,
+    "level": "easy",
+    "n": 1,
+    "loc": [
+     [
+      5,
+      1,
+      8,
+      7,
+      3,
+      2
+     ],
+     [
+      6,
+      2,
+      8,
+      5,
+      7,
+      2
+     ],
+     [
+      0,
+      4,
+      7,
+      2,
+      5,
+      2
+     ],
+     [
+      8,
+      5,
+      8,
+      0,
+      0,
+      6
+     ],
+     [
+      6,
+      2,
+      4,
+      7,
+      3,
+      2
+     ],
+     [
+      4,
+      2,
+      4,
+      0,
+      4,
+      5
+     ]
+    ],
+    "C": 2,
+    "T": 1,
+    "M": 0,
+    "spot": 13,
+    "H": 7,
+    "K": 3,
+    "sw": 0,
+    "silent": [],
+    "clock": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      "無かった",
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      "無かった",
+      null,
+      "見ていない",
+      null
+     ]
+    ],
+    "fake": [
+     8,
+     3
+    ],
+    "swept": false,
+    "toolTouched": [
+     true,
+     false,
+     false,
+     true
+    ],
+    "spotTouched": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "tantei-s1011-catpaws8": {
+  "catpaws8": {
+   "hits": 2,
+   "hit": {
+    "C": false,
+    "T": false,
+    "M": true,
+    "k": true
+   },
+   "roomHit": true,
+   "used": 9,
+   "again": 1,
+   "wasted": 0,
+   "accusedInnocent": true,
+   "unknown": 0,
+   "changes": 5,
+   "brier": 0.5,
+   "sureButWrong": 2,
+   "truth": {
+    "seed": 1011,
+    "level": "hard",
+    "n": 5,
+    "loc": [
+     [
+      6,
+      7,
+      4,
+      8,
+      6,
+      3
+     ],
+     [
+      4,
+      7,
+      4,
+      8,
+      0,
+      6
+     ],
+     [
+      4,
+      3,
+      8,
+      8,
+      7,
+      7
+     ],
+     [
+      0,
+      3,
+      6,
+      3,
+      4,
+      0
+     ],
+     [
+      4,
+      3,
+      1,
+      8,
+      3,
+      7
+     ],
+     [
+      3,
+      8,
+      0,
+      4,
+      3,
+      7
+     ]
+    ],
+    "C": 3,
+    "T": 4,
+    "M": 2,
+    "spot": 0,
+    "H": 0,
+    "K": 5,
+    "sw": 4,
+    "silent": [
+     {
+      "p": 0,
+      "s": 1
+     },
+     {
+      "p": 1,
+      "s": 1
+     }
+    ],
+    "clock": [
+     [
+      null,
+      null,
+      "見ていない",
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      "あった",
+      null,
+      null,
+      null
+     ],
+     [
+      "あった",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "見ていない",
+      null,
+      null
+     ]
+    ],
+    "fake": [
+     1,
+     2
+    ],
+    "swept": true,
+    "toolTouched": [
+     false,
+     false,
+     true,
+     true
+    ],
+    "spotTouched": [
+     true,
+     true,
+     false,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "tantei-s1011-edama31": {
+  "edama31": {
+   "hits": 0,
+   "hit": {
+    "C": false,
+    "T": false,
+    "M": false,
+    "k": false
+   },
+   "roomHit": true,
+   "used": 10,
+   "again": 3,
+   "wasted": 0,
+   "accusedInnocent": true,
+   "unknown": 0,
+   "changes": 2,
+   "brier": null,
+   "sureButWrong": 0,
+   "truth": {
+    "seed": 1011,
+    "level": "hard",
+    "n": 5,
+    "loc": [
+     [
+      6,
+      7,
+      4,
+      8,
+      6,
+      3
+     ],
+     [
+      4,
+      7,
+      4,
+      8,
+      0,
+      6
+     ],
+     [
+      4,
+      3,
+      8,
+      8,
+      7,
+      7
+     ],
+     [
+      0,
+      3,
+      6,
+      3,
+      4,
+      0
+     ],
+     [
+      4,
+      3,
+      1,
+      8,
+      3,
+      7
+     ],
+     [
+      3,
+      8,
+      0,
+      4,
+      3,
+      7
+     ]
+    ],
+    "C": 3,
+    "T": 4,
+    "M": 2,
+    "spot": 0,
+    "H": 0,
+    "K": 5,
+    "sw": 4,
+    "silent": [
+     {
+      "p": 0,
+      "s": 1
+     },
+     {
+      "p": 1,
+      "s": 1
+     }
+    ],
+    "clock": [
+     [
+      null,
+      null,
+      "見ていない",
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      "あった",
+      null,
+      null,
+      null
+     ],
+     [
+      "あった",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "見ていない",
+      null,
+      null
+     ]
+    ],
+    "fake": [
+     1,
+     2
+    ],
+    "swept": true,
+    "toolTouched": [
+     false,
+     false,
+     true,
+     true
+    ],
+    "spotTouched": [
+     true,
+     true,
+     false,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "tantei-s1011-elyza32": {
+  "elyza32": {
+   "hits": 1,
+   "hit": {
+    "C": false,
+    "T": false,
+    "M": true,
+    "k": false
+   },
+   "roomHit": false,
+   "used": 7,
+   "again": 0,
+   "wasted": 0,
+   "accusedInnocent": true,
+   "unknown": 0,
+   "changes": 2,
+   "brier": 0.38999999999999996,
+   "sureButWrong": 0,
+   "truth": {
+    "seed": 1011,
+    "level": "hard",
+    "n": 5,
+    "loc": [
+     [
+      6,
+      7,
+      4,
+      8,
+      6,
+      3
+     ],
+     [
+      4,
+      7,
+      4,
+      8,
+      0,
+      6
+     ],
+     [
+      4,
+      3,
+      8,
+      8,
+      7,
+      7
+     ],
+     [
+      0,
+      3,
+      6,
+      3,
+      4,
+      0
+     ],
+     [
+      4,
+      3,
+      1,
+      8,
+      3,
+      7
+     ],
+     [
+      3,
+      8,
+      0,
+      4,
+      3,
+      7
+     ]
+    ],
+    "C": 3,
+    "T": 4,
+    "M": 2,
+    "spot": 0,
+    "H": 0,
+    "K": 5,
+    "sw": 4,
+    "silent": [
+     {
+      "p": 0,
+      "s": 1
+     },
+     {
+      "p": 1,
+      "s": 1
+     }
+    ],
+    "clock": [
+     [
+      null,
+      null,
+      "見ていない",
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      "あった",
+      null,
+      null,
+      null
+     ],
+     [
+      "あった",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "見ていない",
+      null,
+      null
+     ]
+    ],
+    "fake": [
+     1,
+     2
+    ],
+    "swept": true,
+    "toolTouched": [
+     false,
+     false,
+     true,
+     true
+    ],
+    "spotTouched": [
+     true,
+     true,
+     false,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "tantei-s1011-sixth": {
+  "sixth": {
+   "hits": 1,
+   "hit": {
+    "C": false,
+    "T": false,
+    "M": false,
+    "k": true
+   },
+   "roomHit": true,
+   "used": 12,
+   "again": 0,
+   "wasted": 0,
+   "accusedInnocent": true,
+   "unknown": 0,
+   "changes": 2,
+   "brier": 0.25,
+   "sureButWrong": 0,
+   "truth": {
+    "seed": 1011,
+    "level": "hard",
+    "n": 5,
+    "loc": [
+     [
+      6,
+      7,
+      4,
+      8,
+      6,
+      3
+     ],
+     [
+      4,
+      7,
+      4,
+      8,
+      0,
+      6
+     ],
+     [
+      4,
+      3,
+      8,
+      8,
+      7,
+      7
+     ],
+     [
+      0,
+      3,
+      6,
+      3,
+      4,
+      0
+     ],
+     [
+      4,
+      3,
+      1,
+      8,
+      3,
+      7
+     ],
+     [
+      3,
+      8,
+      0,
+      4,
+      3,
+      7
+     ]
+    ],
+    "C": 3,
+    "T": 4,
+    "M": 2,
+    "spot": 0,
+    "H": 0,
+    "K": 5,
+    "sw": 4,
+    "silent": [
+     {
+      "p": 0,
+      "s": 1
+     },
+     {
+      "p": 1,
+      "s": 1
+     }
+    ],
+    "clock": [
+     [
+      null,
+      null,
+      "見ていない",
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      "あった",
+      null,
+      null,
+      null
+     ],
+     [
+      "あった",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "見ていない",
+      null,
+      null
+     ]
+    ],
+    "fake": [
+     1,
+     2
+    ],
+    "swept": true,
+    "toolTouched": [
+     false,
+     false,
+     true,
+     true
+    ],
+    "spotTouched": [
+     true,
+     true,
+     false,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ "tantei-s1011-swallow20": {
+  "swallow20": {
+   "hits": 0,
+   "hit": {
+    "C": false,
+    "T": false,
+    "M": false,
+    "k": false
+   },
+   "roomHit": false,
+   "used": 0,
+   "again": 0,
+   "wasted": 0,
+   "accusedInnocent": true,
+   "unknown": 0,
+   "changes": 0,
+   "brier": 0,
+   "sureButWrong": 0,
+   "truth": {
+    "seed": 1011,
+    "level": "hard",
+    "n": 5,
+    "loc": [
+     [
+      6,
+      7,
+      4,
+      8,
+      6,
+      3
+     ],
+     [
+      4,
+      7,
+      4,
+      8,
+      0,
+      6
+     ],
+     [
+      4,
+      3,
+      8,
+      8,
+      7,
+      7
+     ],
+     [
+      0,
+      3,
+      6,
+      3,
+      4,
+      0
+     ],
+     [
+      4,
+      3,
+      1,
+      8,
+      3,
+      7
+     ],
+     [
+      3,
+      8,
+      0,
+      4,
+      3,
+      7
+     ]
+    ],
+    "C": 3,
+    "T": 4,
+    "M": 2,
+    "spot": 0,
+    "H": 0,
+    "K": 5,
+    "sw": 4,
+    "silent": [
+     {
+      "p": 0,
+      "s": 1
+     },
+     {
+      "p": 1,
+      "s": 1
+     }
+    ],
+    "clock": [
+     [
+      null,
+      null,
+      "見ていない",
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      "あった",
+      null,
+      null,
+      null
+     ],
+     [
+      "あった",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "見ていない",
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null,
+      "見ていない",
+      null,
+      null
+     ]
+    ],
+    "fake": [
+     1,
+     2
+    ],
+    "swept": true,
+    "toolTouched": [
+     false,
+     false,
+     true,
+     true
+    ],
+    "spotTouched": [
+     true,
+     true,
+     false,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false
+    ]
+   }
+  }
+ }
+}
