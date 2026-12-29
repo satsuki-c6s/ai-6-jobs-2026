@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>市長・家の PC の AI の動きを見る</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../../view/view.css">
+</head>
+<body>
+<header><a href="../../index.html">ほかの仕事を見る</a><h1>市長 (家の PC の版)</h1><p>決まったお金で、20 期のあいだ町を立て直す</p></header>
+<main>
+<div class="bar"><label for="pick">見る記録</label><select id="pick"></select></div>
+<canvas id="out" width="1920" height="1080" role="img" aria-label="箱庭"></canvas>
+<p id="note" role="status">3D の箱庭を用意しています。</p>
+<div class="bar"><button id="play" type="button" disabled>再生</button><input id="seek" type="range" min="0" max="1" step="0.05" value="0" aria-label="場面の位置" disabled><output id="time" for="seek">0:00</output><label for="speed">速さ</label><select id="speed"><option value="0.5">半分</option><option value="1" selected>ふつう</option><option value="2">2 倍</option><option value="4">4 倍</option></select></div>
+<section id="talk" hidden><h2>渡した文と返事</h2><p>AI に渡した文と、返ってきた文の全部です。</p><div id="lines"></div></section>
+</main>
+<script src="rec/list.js"></script>
+<script src="../../../view/mayor/app.js"></script>
+</body>
+</html>

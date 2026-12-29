@@ -1,0 +1,75 @@
+{
+ "software": "llama.cpp b13602",
+ "context": 49152,
+ "maxOutputTokens": 32000,
+ "waitMinutes": {
+  "ふつう": 20,
+  "先生": 40
+ },
+ "ais": [
+  {
+   "id": "qwen35",
+   "label": "Qwen4-35B-A3B",
+   "weights": "unsloth の UD-Q4_K_M",
+   "revision": "3260a77d",
+   "thinking": "何も足さない (= high)",
+   "sampling": {
+    "temperature": 1,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0,
+    "presence_penalty": 0,
+    "repeat_penalty": 1
+   }
+  },
+  {
+   "id": "gemma4",
+   "label": "Gemma 4 26B",
+   "weights": "Google の q4_0",
+   "revision": "d1c082be",
+   "thinking": "何も足さない (= 考える)",
+   "sampling": {
+    "temperature": 1,
+    "top_p": 0.95,
+    "top_k": 64,
+    "min_p": 0
+   }
+  },
+  {
+   "id": "gptoss20",
+   "label": "gpt-oss 20B",
+   "weights": "ggml-org の MXFP4 (もともと縮めた形で配られている)",
+   "revision": "41e8a94d",
+   "thinking": "何も足さない (= medium)",
+   "sampling": {
+    "temperature": 1,
+    "top_p": 1,
+    "top_k": 0,
+    "min_p": 0
+   }
+  },
+  {
+   "id": "llmjp42",
+   "label": "LLM-jp-4.2 8B",
+   "weights": "作者の Q4_K_M",
+   "revision": "65a67ffc",
+   "thinking": "何も足さない (= medium)",
+   "sampling": {
+    "temperature": 0.8,
+    "top_p": 1,
+    "top_k": 64,
+    "min_p": 0
+   }
+  },
+  {
+   "id": "ministral8",
+   "label": "Ministral 3 8B",
+   "weights": "作者の Q4_K_M",
+   "revision": "0102285a",
+   "thinking": "考えない作り",
+   "sampling": {
+    "temperature": 0.05
+   }
+  }
+ ]
+}

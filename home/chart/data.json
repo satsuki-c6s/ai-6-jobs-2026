@@ -1,0 +1,171 @@
+{
+ "cloud": [
+  {
+   "key": "claude",
+   "name": "Claude Opus 5.6",
+   "group": "cloud",
+   "score": {
+    "shirei": 80.5787405052111,
+    "mayor": 79.55,
+    "tantei": 100,
+    "sensei": 88.54166666666667
+   },
+   "x": 87.16760179296945,
+   "cost": {
+    "shirei": 1.362692,
+    "mayor": 1.44806,
+    "tantei": 0.351104,
+    "sensei": 0.220824,
+    "kaisha": 0.728036,
+    "torihiki": 1.089716
+   },
+   "y": 3.3826799999999997
+  },
+  {
+   "key": "gpt",
+   "name": "GPT-6.3 Astra",
+   "group": "cloud",
+   "score": {
+    "shirei": 78.69965553789083,
+    "mayor": 78.9,
+    "tantei": 100,
+    "sensei": 45.833333333333336
+   },
+   "x": 75.85824721780604,
+   "cost": {
+    "shirei": 1.038776,
+    "mayor": 1.387464,
+    "tantei": 0.317432,
+    "sensei": 0.305024,
+    "kaisha": 0.836424,
+    "torihiki": 1.125808
+   },
+   "y": 3.048696
+  },
+  {
+   "key": "gemini",
+   "name": "Gemini 4 Carbon",
+   "group": "cloud",
+   "score": {
+    "shirei": 79.88429606076664,
+    "mayor": 82.05000000000001,
+    "tantei": 100,
+    "sensei": 93.75
+   },
+   "x": 88.92107401519166,
+   "cost": {
+    "shirei": 5.11106,
+    "mayor": 5.333964,
+    "tantei": 1.120656,
+    "sensei": 1.849908,
+    "kaisha": 2.633912,
+    "torihiki": 5.40384
+   },
+   "y": 13.415588
+  },
+  {
+   "key": "grok",
+   "name": "Grok 4.7",
+   "group": "cloud",
+   "score": {
+    "shirei": 72.76541247129482,
+    "mayor": 74.75,
+    "tantei": 91.66666666666667,
+    "sensei": 73.95833333333333
+   },
+   "x": 78.28510311782371,
+   "cost": {
+    "shirei": 4.66266,
+    "mayor": 4.066916,
+    "tantei": 1.436696,
+    "sensei": 0.99378,
+    "kaisha": 2.10549,
+    "torihiki": 4.6331
+   },
+   "y": 11.160051999999999
+  },
+  {
+   "key": "qwen",
+   "name": "Qwen4 Max",
+   "group": "cloud",
+   "score": {
+    "shirei": 68.84605193428722,
+    "mayor": 79.8,
+    "tantei": 100,
+    "sensei": 51.041666666666664
+   },
+   "x": 74.92192965023847,
+   "cost": {
+    "shirei": 1.4734514250000001,
+    "mayor": 1.003314,
+    "tantei": 0.36283065000000003,
+    "sensei": 0.14852347500000002,
+    "kaisha": 0.871360425,
+    "torihiki": 2.199058575
+   },
+   "y": 2.9881195500000004
+  }
+ ],
+ "home": [
+  {
+   "name": "Qwen4 35B",
+   "group": "home",
+   "score": {
+    "shirei": 60.1,
+    "mayor": 71.2,
+    "tantei": 66.6675,
+    "sensei": 67.7
+   },
+   "x": 66.416875,
+   "y": 0
+  },
+  {
+   "name": "Gemma 4 26B",
+   "group": "home",
+   "score": {
+    "shirei": 49.4,
+    "mayor": 75.8,
+    "tantei": 41.667500000000004,
+    "sensei": 0
+   },
+   "x": 41.716875,
+   "y": 0
+  },
+  {
+   "name": "gpt-oss 20B",
+   "group": "home",
+   "score": {
+    "shirei": 9.4,
+    "mayor": 78.5,
+    "tantei": 58.332499999999996,
+    "sensei": 71.9
+   },
+   "x": 54.533125000000005,
+   "y": 0
+  },
+  {
+   "name": "LLM-jp-4.2 8B",
+   "group": "home",
+   "score": {
+    "shirei": 25.3,
+    "mayor": 78.9,
+    "tantei": 41.667500000000004,
+    "sensei": 61.5
+   },
+   "x": 51.841875,
+   "y": 0
+  },
+  {
+   "name": "Ministral 3 8B",
+   "group": "home",
+   "score": {
+    "shirei": 3.6,
+    "mayor": 70.7,
+    "tantei": 8.3325,
+    "sensei": 30.2
+   },
+   "x": 28.208125,
+   "y": 0
+  }
+ ]
+}
